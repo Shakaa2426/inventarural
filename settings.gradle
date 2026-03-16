@@ -1,0 +1,3 @@
+rootProject.name = 'InventaRural1.0'
+
+include 'app'
